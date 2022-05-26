@@ -4,3 +4,4 @@ Welcome to the wikitest wiki!
 
 - [read2](https://github.com/koukemo/wikitest/wiki/test2)
 
+![img](/pic.png)
